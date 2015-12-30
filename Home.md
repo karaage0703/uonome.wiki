@@ -23,3 +23,5 @@ small files
 [uonome.key](uonome.key)
 
 <img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/007.png" alt="uonome" width="640" height="480">
+
+<img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/008.png" alt="uonome" width="640" height="480">
