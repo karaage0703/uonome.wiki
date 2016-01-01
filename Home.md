@@ -13,9 +13,9 @@ Welcome to the uonome wiki!
 small files
 
 
-<img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/005.jpg" alt="uonome" width="640" height="480">
+<img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/005.jpg" alt="uonome" width="937" height="464">
 
-<img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/006.jpg" alt="uonome" width="640" height="480">
+<img src="https://raw.githubusercontent.com/wiki/karaage0703/uonome/006.jpg" alt="uonome" width="480" height="480">
 
 
 
